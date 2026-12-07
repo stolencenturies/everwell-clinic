@@ -1,0 +1,58 @@
+# WordPress core and environment files
+/wp-admin/
+/wp-includes/
+/wp-content/index.php
+/wp-config.php
+/wp-config-*.php
+/.htaccess
+/license.txt
+/readme.html
+/xmlrpc.php
+
+# WordPress runtime content and private data
+/wp-content/uploads/
+/wp-content/cache/
+/wp-content/upgrade/
+/wp-content/backup*/
+/wp-content/ai1wm-backups/
+/wp-content/backups/
+/wp-content/debug.log
+/wp-content/*.sql
+*.sql
+*.sqlite
+*.sqlite3
+
+# Keep this project's custom plugins; ignore other local plugins/themes by default
+/wp-content/plugins/*
+!/wp-content/plugins/everwell-clinic-website/
+/wp-content/plugins/everwell-clinic-website/*
+!/wp-content/plugins/everwell-clinic-website/everwell-clinic-website.php
+!/wp-content/plugins/everwell-clinic-website/README.md
+!/wp-content/plugins/everwell-clinic-website/assets/
+/wp-content/plugins/everwell-clinic-website/assets/*
+!/wp-content/plugins/everwell-clinic-website/assets/css/
+/wp-content/plugins/everwell-clinic-website/assets/css/*
+!/wp-content/plugins/everwell-clinic-website/assets/css/everwell-clinic.css
+
+!/wp-content/plugins/everwell-clinic-appointments/
+/wp-content/plugins/everwell-clinic-appointments/*
+
+# Local environment, editor and OS files
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependency/build artifacts
+vendor/
+node_modules/
+dist/
+build/
