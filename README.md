@@ -66,15 +66,15 @@ Handles appointment enquiry submissions, validation, private enquiry records, no
 
 ## Demo walkthrough
 
-A short walkthrough should cover:
+**[Watch the Everwell Clinic Loom walkthrough](https://www.loom.com/share/d92edfe53e0b4b1cb6fef74fe237cf55)**
+
+The walkthrough demonstrates:
 
 1. Homepage and responsive layout
 2. About, Services, Doctors and Contact pages
 3. Appointment enquiry form using fictional test data
 4. Enquiry appearing in the WordPress dashboard
 5. Admin status update and email notification flow
-
-A Loom walkthrough link and screenshots will be added here when ready.
 
 ## Security and privacy notes
 
@@ -86,7 +86,7 @@ A Loom walkthrough link and screenshots will be added here when ready.
 
 ## Screenshots
 
-Add optimized, non-sensitive screenshots to `screenshots/` and link them here. Ensure screenshots contain no real names, email addresses, phone numbers, submissions, credentials or other private data.
+See the screenshots committed in the `screenshots/` directory. Ensure screenshots contain no real names, email addresses, phone numbers, submissions, credentials or other private data.
 
 ## Author
 
