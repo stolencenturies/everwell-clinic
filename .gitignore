@@ -35,7 +35,11 @@
 !/wp-content/plugins/everwell-clinic-website/assets/css/everwell-clinic.css
 
 !/wp-content/plugins/everwell-clinic-appointments/
-/wp-content/plugins/everwell-clinic-appointments/*
+!/wp-content/plugins/everwell-clinic-appointments/everwell-clinic-appointments.php
+!/wp-content/plugins/everwell-clinic-appointments/README.md
+!/wp-content/plugins/everwell-clinic-appointments/assets/
+/wp-content/plugins/everwell-clinic-appointments/assets/*
+!/wp-content/plugins/everwell-clinic-appointments/assets/**
 
 # Local environment, editor and OS files
 .env

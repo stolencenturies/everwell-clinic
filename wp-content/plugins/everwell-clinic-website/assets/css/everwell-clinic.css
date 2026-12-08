@@ -1,0 +1,243 @@
+/* Everwell Clinic — responsive WordPress demo homepage */
+.everwell-site {
+	--ew-cream: #f7f7f0;
+	--ew-green: #476b57;
+	--ew-dark: #26372e;
+	--ew-muted: #68766c;
+	--ew-pale: #e8efe8;
+	--ew-white: #fff;
+	color: var(--ew-dark);
+	background: var(--ew-cream);
+	font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+	font-size: 16px;
+	line-height: 1.6;
+	overflow: hidden;
+}
+.everwell-site * { box-sizing: border-box; }
+.everwell-site a { text-decoration: none; }
+.everwell-site img { display: block; max-width: 100%; height: auto; }
+.everwell-header {
+	max-width: 1240px; margin: 0 auto; padding: 24px 32px;
+	display: flex; align-items: center; justify-content: space-between; gap: 28px;
+}
+.everwell-brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ew-dark); font-size: 21px; font-weight: 750; letter-spacing: -1px; }
+.everwell-brand-mark { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 50%; color: white; background: var(--ew-green); font-size: 23px; font-weight: 400; line-height: 1; }
+.everwell-brand-light { color: var(--ew-green); font-weight: 400; }
+.everwell-nav { display: flex; gap: 30px; align-items: center; }
+.everwell-nav a, .everwell-text-link { color: var(--ew-dark); font-size: 13px; font-weight: 600; }
+.everwell-nav a:hover, .everwell-text-link:hover { color: var(--ew-green); }
+.everwell-button { display: inline-flex; align-items: center; justify-content: center; gap: 18px; padding: 15px 22px; border-radius: 3px; background: var(--ew-green); color: white !important; font-size: 13px; font-weight: 650; transition: transform .2s, background .2s; }
+.everwell-button:hover { transform: translateY(-2px); background: #365642; }
+.everwell-button-small { padding: 11px 16px; }
+.everwell-hero { max-width: 1240px; margin: 0 auto; padding: 62px 32px 76px; display: grid; grid-template-columns: .92fr 1.08fr; align-items: center; gap: 64px; }
+.everwell-eyebrow { margin: 0 0 22px; color: var(--ew-green); font-size: 10px; font-weight: 750; letter-spacing: 1.8px; }
+.everwell-eyebrow span { display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: #9aaa83; vertical-align: 1px; }
+.everwell-hero h1 { max-width: 560px; margin: 0; color: var(--ew-dark); font-family: Georgia, "Times New Roman", serif; font-size: clamp(52px, 6vw, 82px); font-weight: 400; letter-spacing: -3.8px; line-height: .99; }
+.everwell-site h1 em, .everwell-site h2 em { color: var(--ew-green); font-weight: 400; }
+.everwell-lead { max-width: 470px; margin: 26px 0 30px; color: var(--ew-muted); font-size: 16px; line-height: 1.8; }
+.everwell-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; }
+.everwell-text-link { display: inline-flex; gap: 12px; align-items: center; }
+.everwell-proof { display: flex; align-items: center; gap: 13px; margin-top: 54px; }
+.everwell-proof-icon { width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid #d8e0d5; border-radius: 50%; color: var(--ew-green); font-size: 19px; }
+.everwell-proof p { margin: 0; color: var(--ew-dark); font-size: 12px; line-height: 1.5; }
+.everwell-proof p span { color: var(--ew-muted); }
+.everwell-hero-visual { position: relative; min-height: 490px; }
+.everwell-hero-visual > img { width: 100%; height: 490px; object-fit: cover; object-position: center 25%; border-radius: 48% 48% 4px 4px; }
+.everwell-image-note { position: absolute; left: -34px; bottom: 35px; display: flex; align-items: center; gap: 12px; padding: 16px 20px; background: white; box-shadow: 0 12px 38px #26372e18; }
+.everwell-note-icon { width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: var(--ew-pale); color: var(--ew-green); }
+.everwell-image-note strong, .everwell-image-note small { display: block; }
+.everwell-image-note strong { font-size: 12px; }
+.everwell-image-note small { color: var(--ew-muted); font-size: 10px; }
+.everwell-image-index { position: absolute; right: 18px; bottom: 17px; color: white; font-size: 12px; font-weight: 700; text-shadow: 0 1px 5px #0008; }
+.everwell-image-index span { opacity: .7; }
+.everwell-trust { padding: 23px 32px; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 48px; border-top: 1px solid #e5e8df; border-bottom: 1px solid #e5e8df; }
+.everwell-trust p { margin: 0; color: var(--ew-muted); font-size: 9px; font-weight: 750; letter-spacing: 1.5px; }
+.everwell-trust div { color: var(--ew-dark); font-size: 11px; font-weight: 600; }
+.everwell-trust div span { margin-right: 7px; color: var(--ew-green); }
+.everwell-section { max-width: 1240px; margin: 0 auto; padding: 105px 32px; }
+.everwell-section-heading { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-bottom: 44px; }
+.everwell-section-heading .everwell-eyebrow { margin-bottom: 15px; }
+.everwell-section-heading h2, .everwell-about h2, .everwell-cta h2 { margin: 0; color: var(--ew-dark); font-family: Georgia, "Times New Roman", serif; font-size: clamp(38px, 4.5vw, 58px); font-weight: 400; letter-spacing: -1.8px; line-height: 1.08; }
+.everwell-section-heading > p { max-width: 360px; margin: 0 0 5px; color: var(--ew-muted); font-size: 13px; line-height: 1.8; }
+.everwell-service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.everwell-service-card { min-height: 270px; padding: 30px; border: 1px solid #e3e7df; background: #fbfbf7; }
+.everwell-service-featured { background: var(--ew-pale); border-color: var(--ew-pale); }
+.everwell-service-icon { width: 43px; height: 43px; display: grid; place-items: center; margin-bottom: 25px; border-radius: 50%; background: white; color: var(--ew-green); font-size: 24px; }
+.everwell-card-number { margin: 0 0 9px; color: var(--ew-green); font-size: 9px; font-weight: 750; letter-spacing: 1.2px; }
+.everwell-service-card h3 { margin: 0 0 10px; font-family: Georgia, serif; font-size: 25px; font-weight: 400; }
+.everwell-service-card > p:not(.everwell-card-number) { min-height: 52px; margin: 0 0 20px; color: var(--ew-muted); font-size: 12px; line-height: 1.7; }
+.everwell-service-card a { color: var(--ew-green); font-size: 11px; font-weight: 700; }
+.everwell-about { display: grid; grid-template-columns: 1fr 1fr; background: var(--ew-pale); }
+.everwell-about-image { min-height: 540px; }
+.everwell-about-image img { width: 100%; height: 100%; min-height: 540px; object-fit: cover; }
+.everwell-about-copy { align-self: center; max-width: 600px; padding: 80px clamp(35px, 7vw, 105px); }
+.everwell-about-copy .everwell-eyebrow { margin-bottom: 18px; }
+.everwell-about-copy h2 { font-size: clamp(38px, 4vw, 54px); }
+.everwell-about-copy > p:not(.everwell-eyebrow) { margin: 22px 0; color: var(--ew-muted); font-size: 13px; line-height: 1.9; }
+.everwell-about-copy ul { display: grid; gap: 12px; margin: 25px 0 30px; padding: 0; list-style: none; }
+.everwell-about-copy li { color: var(--ew-dark); font-size: 12px; }
+.everwell-about-copy li span { margin-right: 10px; color: var(--ew-green); font-weight: 800; }
+.everwell-doctors { padding-top: 100px; }
+.everwell-doctor-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.everwell-doctor-card { background: #fbfbf7; }
+.everwell-doctor-card img { width: 100%; height: 310px; object-fit: cover; object-position: center top; }
+.everwell-doctor-card > div { padding: 20px; }
+.everwell-doctor-card p { margin: 0 0 8px; color: var(--ew-green); font-size: 9px; font-weight: 750; letter-spacing: 1px; }
+.everwell-doctor-card h3 { margin: 0 0 4px; font-family: Georgia, serif; font-size: 22px; font-weight: 400; }
+.everwell-doctor-card span { color: var(--ew-muted); font-size: 11px; }
+.everwell-cta { margin: 0 32px 85px; padding: 65px clamp(30px, 7vw, 100px); display: flex; align-items: center; justify-content: space-between; gap: 30px; background: var(--ew-green); }
+.everwell-cta .everwell-eyebrow { color: #d5e2d5; }
+.everwell-cta h2 { color: white; }
+.everwell-cta h2 em { color: #d9e5d6; }
+.everwell-button-light { flex-shrink: 0; background: white; color: var(--ew-green) !important; }
+.everwell-button-light:hover { background: var(--ew-pale); }
+.everwell-footer { max-width: 1240px; margin: 0 auto; padding: 0 32px 35px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.everwell-footer > p { margin: 0; color: var(--ew-muted); font-size: 11px; }
+.everwell-demo-label { color: #89958b; font-size: 8px; letter-spacing: 1px; text-align: right; }
+
+@media (max-width: 800px) {
+	.everwell-header { padding: 20px 22px; flex-wrap: wrap; }
+	.everwell-nav { order: 3; width: 100%; justify-content: center; gap: 20px; }
+	.everwell-hero { padding: 45px 22px 55px; grid-template-columns: 1fr; gap: 38px; }
+	.everwell-hero-visual, .everwell-hero-visual > img { min-height: 390px; height: 390px; }
+	.everwell-image-note { left: 12px; }
+	.everwell-trust { gap: 15px 25px; padding: 22px; }
+	.everwell-section { padding: 75px 22px; }
+	.everwell-section-heading { align-items: start; flex-direction: column; gap: 18px; }
+	.everwell-service-grid, .everwell-doctor-grid { grid-template-columns: 1fr 1fr; }
+	.everwell-about { grid-template-columns: 1fr; }
+	.everwell-about-image, .everwell-about-image img { min-height: 360px; height: 360px; }
+	.everwell-about-copy { padding: 55px 25px; }
+	.everwell-cta { margin: 0 22px 60px; padding: 45px 28px; align-items: start; flex-direction: column; }
+	.everwell-footer { padding: 0 22px 28px; flex-wrap: wrap; }
+}
+@media (max-width: 520px) {
+	.everwell-header { gap: 15px; }
+	.everwell-brand { font-size: 19px; }
+	.everwell-header .everwell-button { padding: 10px 12px; font-size: 11px; }
+	.everwell-nav { justify-content: space-between; gap: 10px; }
+	.everwell-nav a { font-size: 11px; }
+	.everwell-hero h1 { font-size: 54px; }
+	.everwell-hero-visual, .everwell-hero-visual > img { min-height: 330px; height: 330px; }
+	.everwell-actions { align-items: start; flex-direction: column; gap: 17px; }
+	.everwell-service-grid, .everwell-doctor-grid { grid-template-columns: 1fr; }
+	.everwell-doctor-card img { height: 340px; }
+	.everwell-trust { align-items: start; flex-direction: column; gap: 12px; }
+	.everwell-demo-label { text-align: left; }
+}
+
+/* =====================================
+   EVERWELL — INNER PAGES
+===================================== */
+.everwell-inner-content { max-width: 1240px; margin: 0 auto; padding: 30px 32px 100px; }
+.everwell-inner-hero { padding: 85px 0 65px; max-width: 850px; }
+.everwell-inner-hero h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(45px, 6vw, 76px); font-weight: 400; line-height: 1.08; letter-spacing: -2.5px; margin: 0 0 25px; color: var(--ew-dark); }
+.everwell-inner-intro { max-width: 650px; font-size: 16px; line-height: 1.9; color: var(--ew-muted); }
+.everwell-inner-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.everwell-inner-card { padding: 35px; min-height: 210px; background: #fbfbf7; border: 1px solid #e3e7df; }
+.everwell-inner-card:nth-child(even) { background: var(--ew-pale); border-color: var(--ew-pale); }
+.everwell-inner-card h2 { font-family: Georgia, "Times New Roman", serif; font-size: 29px; font-weight: 400; line-height: 1.25; margin: 25px 0 12px; color: var(--ew-dark); }
+.everwell-inner-card p { color: var(--ew-muted); font-size: 13px; line-height: 1.9; margin: 0; }
+.everwell-inner-cta { margin-top: 80px; padding: 65px; background: var(--ew-green); }
+.everwell-inner-cta .everwell-eyebrow { color: #d5e2d5; }
+.everwell-inner-cta h2 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(38px, 5vw, 58px); font-weight: 400; line-height: 1.1; color: white; margin: 0 0 30px; }
+.everwell-inner-cta h2 em { color: #d9e5d6; }
+
+@media (max-width: 700px) {
+	.everwell-inner-content { padding: 20px 22px 65px; }
+	.everwell-inner-hero { padding: 55px 0 40px; }
+	.everwell-inner-grid { grid-template-columns: 1fr; }
+	.everwell-inner-card { padding: 26px; }
+	.everwell-inner-cta { padding: 38px 26px; margin-top: 50px; }
+}
+
+/* =====================================
+   EVERWELL APPOINTMENT SYSTEM
+===================================== */
+.everwell-appointment-panel { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 65px; padding: 65px; background: #e8efe8; margin: 30px 0 70px; }
+.everwell-appointment-heading h2 { font-family: Georgia, serif; font-size: clamp(38px, 4vw, 55px); font-weight: 400; line-height: 1.12; margin: 0 0 20px; }
+.everwell-appointment-heading h2 em { color: var(--ew-green); }
+.everwell-appointment-heading > p:last-child { color: var(--ew-muted); font-size: 13px; line-height: 1.9; }
+.everwell-appointment-form { display: flex; flex-direction: column; gap: 22px; }
+.everwell-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.everwell-form-field { display: flex; flex-direction: column; gap: 8px; }
+.everwell-form-field label { font-size: 12px; font-weight: 700; color: var(--ew-dark); }
+.everwell-form-field input, .everwell-form-field select, .everwell-form-field textarea { width: 100%; padding: 14px; border: 1px solid #d8e0d5; border-radius: 3px; background: #fff; color: var(--ew-dark); font: inherit; font-size: 13px; }
+.everwell-form-field input:focus, .everwell-form-field select:focus, .everwell-form-field textarea:focus { outline: 2px solid var(--ew-green); outline-offset: 2px; }
+.everwell-form-field textarea { resize: vertical; }
+.everwell-consent { display: flex; align-items: flex-start; gap: 10px; color: var(--ew-muted); font-size: 11px; line-height: 1.7; }
+.everwell-consent input { margin-top: 3px; accent-color: var(--ew-green); flex-shrink: 0; }
+.everwell-submit-button { border: 0; cursor: pointer; align-self: flex-start; font-family: inherit; }
+.everwell-form-success, .everwell-form-error { padding: 15px 18px; margin-bottom: 15px; font-size: 13px; line-height: 1.6; }
+.everwell-form-success { background: #e2f1e5; color: #245b35; border: 1px solid #b8d8c0; }
+.everwell-form-error { background: #f9e9e6; color: #8b3329; border: 1px solid #edc5bd; }
+.everwell-form-disclaimer { font-size: 10px; color: var(--ew-muted); line-height: 1.7; }
+.everwell-honeypot { position: absolute !important; left: -10000px !important; width: 1px; height: 1px; overflow: hidden; }
+
+@media (max-width: 800px) {
+	.everwell-appointment-panel { grid-template-columns: 1fr; gap: 35px; padding: 35px 25px; }
+}
+@media (max-width: 520px) {
+	.everwell-form-row { grid-template-columns: 1fr; }
+}
+
+/* =========================================
+   EVERWELL — ACCESSIBILITY & FINAL POLISH
+========================================= */
+.everwell-site a:focus-visible,
+.everwell-site button:focus-visible,
+.everwell-site input:focus-visible,
+.everwell-site select:focus-visible,
+.everwell-site textarea:focus-visible {
+	outline: 3px solid #476b57;
+	outline-offset: 4px;
+}
+
+/* Smooth navigation */
+.everwell-site a { transition: color .2s ease, opacity .2s ease; }
+
+/*
+ * Keep intrinsic image sizing as the default. Component-specific image rules
+ * above and in responsive breakpoints intentionally set fixed display heights.
+ */
+.everwell-site p { overflow-wrap: break-word; }
+.everwell-site input,
+.everwell-site select,
+.everwell-site textarea { max-width: 100%; }
+.everwell-site input:focus,
+.everwell-site select:focus,
+.everwell-site textarea:focus { border-color: var(--ew-green); }
+.everwell-site { width: 100%; max-width: 100%; }
+
+@media (max-width: 800px) {
+	.everwell-site { overflow-wrap: break-word; }
+	.everwell-hero-copy,
+	.everwell-about-copy { min-width: 0; }
+	.everwell-service-card,
+	.everwell-doctor-card { min-width: 0; }
+	.everwell-cta .everwell-button { align-self: flex-start; }
+}
+
+@media (max-width: 520px) {
+	.everwell-header { padding-left: 18px; padding-right: 18px; }
+	.everwell-section { padding-left: 18px; padding-right: 18px; }
+	.everwell-hero h1 { letter-spacing: -2px; }
+	.everwell-section-heading h2,
+	.everwell-about h2,
+	.everwell-cta h2 { letter-spacing: -1px; }
+	.everwell-service-card { padding: 25px; }
+	.everwell-footer { align-items: flex-start; flex-direction: column; }
+	.everwell-demo-label { max-width: 100%; }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+	.everwell-site *,
+	.everwell-site *::before,
+	.everwell-site *::after {
+		scroll-behavior: auto !important;
+		animation-duration: .01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: .01ms !important;
+	}
+}

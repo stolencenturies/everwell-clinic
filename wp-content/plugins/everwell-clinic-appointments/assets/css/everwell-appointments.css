@@ -1,0 +1,164 @@
+.ew-appointment-section {
+    max-width: 900px;
+    margin: 70px auto;
+    padding: 55px;
+    background: var(--ew-white, #fff);
+    border: 1px solid #e5e9e2;
+    border-radius: 18px;
+    color: var(--ew-dark, #26372e);
+    box-shadow: 0 15px 45px rgba(38, 55, 46, 0.06);
+}
+
+.ew-appointment-heading {
+    max-width: 620px;
+    margin: 0 auto 35px;
+    text-align: center;
+}
+
+.ew-appointment-eyebrow {
+    color: var(--ew-green, #476b57);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.ew-appointment-heading h2 {
+    margin: 12px 0;
+    color: var(--ew-dark, #26372e);
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 5vw, 42px);
+    font-weight: 400;
+}
+
+.ew-appointment-heading p {
+    color: var(--ew-muted, #68766c);
+    line-height: 1.7;
+}
+
+.ew-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.ew-form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.ew-form-full {
+    grid-column: 1 / -1;
+}
+
+.ew-form-field label {
+    color: var(--ew-dark, #26372e);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.ew-form-field input,
+.ew-form-field select,
+.ew-form-field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 15px;
+    border: 1px solid #dce3da;
+    border-radius: 8px;
+    background: #fbfcf9;
+    color: var(--ew-dark, #26372e);
+    font: inherit;
+    font-size: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.ew-form-field input:focus,
+.ew-form-field select:focus,
+.ew-form-field textarea:focus {
+    outline: none;
+    border-color: var(--ew-green, #476b57);
+    box-shadow: 0 0 0 3px rgba(71, 107, 87, 0.12);
+}
+
+.ew-form-field textarea {
+    resize: vertical;
+}
+
+.ew-form-field small {
+    color: var(--ew-muted, #68766c);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.ew-appointment-submit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    margin-top: 28px;
+    padding: 16px 22px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--ew-green, #476b57);
+    color: #fff;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.ew-appointment-submit:hover {
+    background: var(--ew-dark, #26372e);
+    transform: translateY(-2px);
+}
+
+.ew-form-disclaimer {
+    margin: 15px 0 0;
+    color: var(--ew-muted, #68766c);
+    font-size: 11px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.ew-form-notice {
+    margin: 0 0 25px;
+    padding: 15px 18px;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.ew-form-success {
+    background: #edf5ed;
+    color: #315c3d;
+}
+
+.ew-form-error {
+    background: #fbefec;
+    color: #8b3e32;
+}
+
+.ew-form-honeypot {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+@media (max-width: 650px) {
+    .ew-appointment-section {
+        margin: 40px 15px;
+        padding: 30px 20px;
+    }
+
+    .ew-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ew-form-full {
+        grid-column: auto;
+    }
+}
